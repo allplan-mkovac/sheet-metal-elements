@@ -1,0 +1,172 @@
+<?xml version="1.0"?>
+<Element>
+    <StringTable>Allplan PythonParts string table</StringTable>
+    <Item>
+        <TextId>1001</TextId>
+        <Text>Hide endpoint handles</Text>
+    </Item>
+    <Item>
+        <TextId>1002</TextId>
+        <Text>Show endpoint handles</Text>
+    </Item>
+    <Item>
+        <TextId>1003</TextId>
+        <Text>Z rotation handle</Text>
+    </Item>
+    <Item>
+        <TextId>1004</TextId>
+        <Text>Closed path with no offsets, skipping cuts</Text>
+    </Item>
+    <Item>
+        <TextId>1005</TextId>
+        <Text>CutPolyhedronWithPlane for start failed</Text>
+    </Item>
+    <Item>
+        <TextId>1006</TextId>
+        <Text>CutPolyhedronWithPlane for end failed</Text>
+    </Item>
+    <Item>
+        <TextId>1007</TextId>
+        <Text>MakeSubtraction failed: </Text>
+    </Item>
+    <Item>
+        <TextId>1008</TextId>
+        <Text>MakeUnion failed for polyhedron</Text>
+    </Item>
+    <Item>
+        <TextId>1009</TextId>
+        <Text>Warning: resulting_geo returned None, no geometry created</Text>
+    </Item>
+    <Item>
+        <TextId>1010</TextId>
+        <Text>Point $index, Shift to delete</Text>
+    </Item>
+    <Item>
+        <TextId>1011</TextId>
+        <Text>Insert point</Text>
+    </Item>
+    <Item>
+        <TextId>1012</TextId>
+        <Text>Start offset</Text>
+    </Item>
+    <Item>
+        <TextId>1013</TextId>
+        <Text>End offset</Text>
+    </Item>
+    <Item>
+        <TextId>1014</TextId>
+        <Text>Initial create_swept_brep failed: </Text>
+    </Item>
+    <Item>
+        <TextId>1020</TextId>
+        <Text>Format</Text>
+    </Item>
+    <Item>
+        <TextId>1021</TextId>
+        <Text>Surface</Text>
+    </Item>
+    <Item>
+        <TextId>1022</TextId>
+        <Text>Profile geometry</Text>
+    </Item>
+    <Item>
+        <TextId>1023</TextId>
+        <Text>Symbol</Text>
+    </Item>
+    <Item>
+        <TextId>1024</TextId>
+        <Text>RefPointButton</Text>
+    </Item>
+    <Item>
+        <TextId>1025</TextId>
+        <Text>Reference point index</Text>
+    </Item>
+    <Item>
+        <TextId>1026</TextId>
+        <Text>Center of gravity</Text>
+    </Item>
+    <Item>
+        <TextId>1027</TextId>
+        <Text>Center of gravity selected</Text>
+    </Item>
+    <Item>
+        <TextId>1028</TextId>
+        <Text>Offset X</Text>
+    </Item>
+    <Item>
+        <TextId>1029</TextId>
+        <Text>Offset Y</Text>
+    </Item>
+    <Item>
+        <TextId>1030</TextId>
+        <Text>Mirror profile</Text>
+    </Item>
+    <Item>
+        <TextId>1031</TextId>
+        <Text>Polygonization length</Text>
+    </Item>
+    <Item>
+        <TextId>1032</TextId>
+        <Text>Debug</Text>
+    </Item>
+    <Item>
+        <TextId>1033</TextId>
+        <Text>Path geometry</Text>
+    </Item>
+    <Item>
+        <TextId>1034</TextId>
+        <Text>Start angle horizontal</Text>
+    </Item>
+    <Item>
+        <TextId>1035</TextId>
+        <Text>Switch endpoint/offset handles</Text>
+    </Item>
+    <Item>
+        <TextId>1036</TextId>
+        <Text>End angle horizontal</Text>
+    </Item>
+    <Item>
+        <TextId>1037</TextId>
+        <Text>Attributes</Text>
+    </Item>
+    <Item>
+        <TextId>1038</TextId>
+        <Text>Description</Text>
+    </Item>
+    <Item>
+        <TextId>1039</TextId>
+        <Text>IFC predefined type</Text>
+    </Item>
+    <Item>
+        <TextId>1040</TextId>
+        <Text>IFC entity</Text>
+    </Item>
+    <Item>
+        <TextId>1041</TextId>
+        <Text>Attribute set category</Text>
+    </Item>
+    <Item>
+        <TextId>1042</TextId>
+        <Text>Attribute set object</Text>
+    </Item>
+    <Item>
+        <TextId>1043</TextId>
+        <Text>Attributes</Text>
+    </Item>
+    <Item>
+        <TextId>1044</TextId>
+        <Text>Closed path</Text>
+    </Item>
+    <Item>
+        <TextId>1045</TextId>
+        <Text>Enable Z coordinates</Text>
+    </Item>
+    <Item>
+        <TextId>1046</TextId>
+        <Text>Start angle vertical</Text>
+    </Item>
+    <Item>
+        <TextId>1047</TextId>
+        <Text>Sheet metal elements</Text>
+    </Item>
+</Element>

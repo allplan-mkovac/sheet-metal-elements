@@ -1,0 +1,224 @@
+<?xml version="1.0"?>
+<Element>
+    <StringTable>Allplan PythonParts string table</StringTable>
+    <Item>
+        <TextId>1001</TextId>
+        <Text>Skrýt koncové úchyty</Text>
+    </Item>
+    <Item>
+        <TextId>1002</TextId>
+        <Text>Zobrazit koncové úchyty</Text>
+    </Item>
+    <Item>
+        <TextId>1003</TextId>
+        <Text>Úchyt otáčení kolem Z</Text>
+    </Item>
+    <Item>
+        <TextId>1004</TextId>
+        <Text>Uzavřená trasa bez odsazení, přeskočení řezů</Text>
+    </Item>
+    <Item>
+        <TextId>1005</TextId>
+        <Text>Řez polyhedronem rovinou na začátku selhal</Text>
+    </Item>
+    <Item>
+        <TextId>1006</TextId>
+        <Text>Řez polyhedronem rovinou na konci selhal</Text>
+    </Item>
+    <Item>
+        <TextId>1007</TextId>
+        <Text>MakeSubtraction selhal: </Text>
+    </Item>
+    <Item>
+        <TextId>1008</TextId>
+        <Text>MakeUnion selhalo pro polyhedron</Text>
+    </Item>
+    <Item>
+        <TextId>1009</TextId>
+        <Text>Upozornění: resulting_geo vrátilo None, žádná geometrie nevytvořena</Text>
+    </Item>
+    <Item>
+        <TextId>1010</TextId>
+        <Text>Bod $index, Shift pro vymazání</Text>
+    </Item>
+    <Item>
+        <TextId>1011</TextId>
+        <Text>Vložit bod</Text>
+    </Item>
+    <Item>
+        <TextId>1012</TextId>
+        <Text>Posun začátku</Text>
+    </Item>
+    <Item>
+        <TextId>1013</TextId>
+        <Text>Posun konce</Text>
+    </Item>
+    <Item>
+        <TextId>1014</TextId>
+        <Text>Inicializace create_swept_brep selhala: </Text>
+    </Item>
+    <Item>
+        <TextId>1020</TextId>
+        <Text>Formát</Text>
+    </Item>
+    <Item>
+        <TextId>1021</TextId>
+        <Text>Povrch</Text>
+    </Item>
+    <Item>
+        <TextId>1022</TextId>
+        <Text>Geometrie profilu</Text>
+    </Item>
+    <Item>
+        <TextId>1023</TextId>
+        <Text>Symbol</Text>
+    </Item>
+    <Item>
+        <TextId>1024</TextId>
+        <Text>Referenční bod</Text>
+    </Item>
+    <Item>
+        <TextId>1025</TextId>
+        <Text>Index referenčního bodu</Text>
+    </Item>
+    <Item>
+        <TextId>1026</TextId>
+        <Text>Střed těžiště</Text>
+    </Item>
+    <Item>
+        <TextId>1027</TextId>
+        <Text>Referenční bod symbolu</Text>
+    </Item>
+    <Item>
+        <TextId>1028</TextId>
+        <Text>Offset X</Text>
+    </Item>
+    <Item>
+        <TextId>1029</TextId>
+        <Text>Offset Y</Text>
+    </Item>
+    <Item>
+        <TextId>1030</TextId>
+        <Text>Zrcadlit profil</Text>
+    </Item>
+    <Item>
+        <TextId>1031</TextId>
+        <Text>Délka polygonizace</Text>
+    </Item>
+    <Item>
+        <TextId>1032</TextId>
+        <Text>Ladění</Text>
+    </Item>
+    <Item>
+        <TextId>1033</TextId>
+        <Text>Geometrie trasy</Text>
+    </Item>
+    <Item>
+        <TextId>1034</TextId>
+        <Text>Počáteční natočení</Text>
+    </Item>
+    <Item>
+        <TextId>1035</TextId>
+        <Text>Přepnout koncové/offset úchyty</Text>
+    </Item>
+    <Item>
+        <TextId>1036</TextId>
+        <Text>Koncové natočení</Text>
+    </Item>
+    <Item>
+        <TextId>1037</TextId>
+        <Text>Náhled profilu</Text>
+    </Item>
+    <Item>
+        <TextId>1038</TextId>
+        <Text>Popis</Text>
+    </Item>
+    <Item>
+        <TextId>1039</TextId>
+        <Text>IFC predefined type</Text>
+    </Item>
+    <Item>
+        <TextId>1040</TextId>
+        <Text>IFC entity</Text>
+    </Item>
+    <Item>
+        <TextId>1041</TextId>
+        <Text>Attribute set category</Text>
+    </Item>
+    <Item>
+        <TextId>1042</TextId>
+        <Text>Attribute set object</Text>
+    </Item>
+    <Item>
+        <TextId>1043</TextId>
+        <Text>Attributes</Text>
+    </Item>
+    <Item>
+        <TextId>1044</TextId>
+        <Text>Uzavřená trasa</Text>
+    </Item>
+    <Item>
+        <TextId>1045</TextId>
+        <Text>Povolit Z souřadnice</Text>
+    </Item>
+    <Item>
+        <TextId>1046</TextId>
+        <Text>Počáteční natočení</Text>
+    </Item>
+    <Item>
+        <TextId>1047</TextId>
+        <Text>Atributy</Text>
+    </Item>
+    <Item>
+        <TextId>1048</TextId>
+        <Text>Výchozí šířka profilu</Text>
+    </Item>
+    <Item>
+        <TextId>1049</TextId>
+        <Text>Výchozí výška profilu</Text>
+    </Item>
+    <Item>
+        <TextId>1050</TextId>
+        <Text>Použít výchozí profil</Text>
+    </Item>
+    <Item>
+        <TextId>1051</TextId>
+        <Text>Profil</Text>
+    </Item>
+    <Item>
+        <TextId>1052</TextId>
+        <Text>Profile mode</Text>
+    </Item>
+    <Item>
+        <TextId>1053</TextId>
+        <Text>Průměr kruhu</Text>
+    </Item>
+    <Item>
+        <TextId>1100</TextId>
+        <Text>Pokračovat v trase</Text>
+    </Item>
+    <Item>
+        <TextId>1101</TextId>
+        <Text>Přidat před začátek</Text>
+    </Item>
+    <Item>
+        <TextId>1102</TextId>
+        <Text>Z knihovny</Text>
+    </Item>
+    <Item>
+        <TextId>1103</TextId>
+        <Text>Obdélník</Text>
+    </Item>
+    <Item>
+        <TextId>1104</TextId>
+        <Text>Kruh</Text>
+    </Item>
+    <Item>
+        <TextId>1105</TextId>
+        <Text>StartPathHandleClickCounter</Text>
+    </Item>
+    <Item>
+        <TextId>1106</TextId>
+        <Text>ContinuePathHandleClickCounter</Text>
+    </Item>
+</Element>

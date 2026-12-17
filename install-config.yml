@@ -1,0 +1,21 @@
+plugin:
+  name: Klempířské výrobky
+  UUID: c1aa756a-0078-48e4-91b6-0598fd4655b6
+  version: 1.0.1
+  developer: allplan-cz
+  default-language: CZ
+  min-allplan-version: 2026
+
+installation:
+  target-location: STD
+
+tools: 
+  - id: Allplan-cz 
+    pyp: Library\allplan-cz\sheet_metal_elements.pyp 
+    display-name: 
+      en: Sheet metal elements
+      tch: Klempířské výrobky
+    icons:
+      small: PythonPartsActionbar\allplan-cz\sheet_metal_elements_24.png 
+      large: PythonPartsActionbar\allplan-cz\sheet_metal_elements_128.png 
+
